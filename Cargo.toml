@@ -1,0 +1,8 @@
+[package]
+name = "panoptic_abi"
+version = "1.0.0"
+edition = "2021"
+license = "Unlicense"
+description = "Contrats binaires no_std et traits d'interface pour la suite panoptic_*"
+
+[dependencies]
